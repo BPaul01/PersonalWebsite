@@ -1,115 +1,39 @@
 <!DOCTYPE html>
 
-<html class="light" lang="en">
+<html class="light scroll-smooth" lang="en">
 
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <title>AI Strategy Hub - Empowering Small Businesses</title>
+    <title>AI Spark - Empowering Small Businesses</title>
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;600;700&amp;display=swap"
         rel="stylesheet" />
-    <link
-        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
         rel="stylesheet" />
-    <link
-        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
-        rel="stylesheet" />
-    <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#0f62fe",
-                        "on-tertiary": "#ffffff",
-                        "on-error": "#ffffff",
-                        "surface-bright": "#ffffff",
-                        "primary-fixed-dim": "#78a9ff",
-                        "on-secondary-container": "#525252",
-                        "surface-container-highest": "#c6c6c6",
-                        "surface-container-high": "#e0e0e0",
-                        "inverse-primary": "#78a9ff",
-                        "inverse-on-surface": "#f4f4f4",
-                        "on-surface-variant": "#525252",
-                        "on-background": "#161616",
-                        "outline": "#8d8d8d",
-                        "secondary-fixed-dim": "#c6c6c6",
-                        "surface-container-low": "#f4f4f4",
-                        "on-primary": "#ffffff",
-                        "on-primary-fixed": "#001d6c",
-                        "on-error-container": "#750e13",
-                        "surface-variant": "#f4f4f4",
-                        "on-tertiary-fixed": "#022d0d",
-                        "tertiary": "#198038",
-                        "error": "#da1e28",
-                        "on-secondary": "#ffffff",
-                        "surface-tint": "#0f62fe",
-                        "error-container": "#fff1f1",
-                        "inverse-surface": "#393939",
-                        "on-secondary-fixed-variant": "#525252",
-                        "secondary-fixed": "#e0e0e0",
-                        "surface-dim": "#e0e0e0",
-                        "secondary": "#6f6f6f",
-                        "on-primary-container": "#161616",
-                        "tertiary-fixed-dim": "#42be65",
-                        "primary-fixed": "#d0e2ff",
-                        "on-tertiary-fixed-variant": "#044317",
-                        "surface-container": "#f4f4f4",
-                        "secondary-container": "#e0e0e0",
-                        "on-surface": "#161616",
-                        "outline-variant": "#e0e0e0",
-                        "on-primary-fixed-variant": "#0043ce",
-                        "on-tertiary-container": "#044317",
-                        "surface": "#ffffff",
-                        "primary-container": "#d0e2ff",
-                        "background": "#ffffff",
-                        "tertiary-container": "#a7f0ba",
-                        "on-secondary-fixed": "#161616",
-                        "tertiary-fixed": "#a7f0ba",
-                        "surface-container-lowest": "#ffffff"
-                    },
-                    fontFamily: {
-                        "headline": ["IBM Plex Sans"],
-                        "body": ["IBM Plex Sans"],
-                        "label": ["IBM Plex Sans"]
-                    },
-                    borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" },
-                },
-            },
-        }
-    </script>
-    <style>
-        .material-symbols-outlined {
-            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
-            vertical-align: middle;
-        }
-
-        body {
-            font-family: 'IBM Plex Sans', sans-serif;
-        }
-    </style>
+    <script src="assets/tailwind-config.js"></script>
+    <link rel="stylesheet" href="assets/styles.css" />
 </head>
 
 <body class="bg-background text-on-surface">
     <!-- Top Navigation Bar -->
     <nav class="bg-white dark:bg-[#161616] border-b border-[#e0e0e0] dark:border-[#393939] sticky top-0 z-50">
         <div class="flex justify-between items-center w-full px-6 h-12 max-w-[1600px] mx-auto">
-            <div class="text-xl font-semibold text-[#161616] dark:text-white tracking-tight">AI Strategy Hub</div>
+            <div class="text-xl font-semibold text-[#161616] dark:text-white tracking-tight">AI Spark</div>
             <div class="hidden md:flex items-center gap-8 font-['IBM_Plex_Sans'] text-sm tracking-tight">
+               <a class="text-[#525252] dark:text-[#c6c6c6] hover:bg-[#f4f4f4] dark:hover:bg-[#262626] transition-colors duration-200 px-2 py-1"
+                   href="#top">Experience</a>
                 <a class="text-[#525252] dark:text-[#c6c6c6] hover:bg-[#f4f4f4] dark:hover:bg-[#262626] transition-colors duration-200 px-2 py-1"
-                    href="#">Solutions</a>
+                    href="#services">Solutions</a>
                 <a class="text-[#525252] dark:text-[#c6c6c6] hover:bg-[#f4f4f4] dark:hover:bg-[#262626] transition-colors duration-200 px-2 py-1"
-                    href="#">Experience</a>
+                    href="#testimonials">Results</a>
                 <a class="text-[#525252] dark:text-[#c6c6c6] hover:bg-[#f4f4f4] dark:hover:bg-[#262626] transition-colors duration-200 px-2 py-1"
-                    href="#">Results</a>
-                <a class="text-[#525252] dark:text-[#c6c6c6] hover:bg-[#f4f4f4] dark:hover:bg-[#262626] transition-colors duration-200 px-2 py-1"
-                    href="#">Process</a>
+                    href="#footer">Process</a>
             </div>
             <div class="flex items-center gap-4">
-                <button class="bg-primary text-white px-4 py-2 text-sm font-medium hover:opacity-90 transition-opacity">
+                <a href="mailto:bodalepaul.workmail@gmail.com" class="bg-primary text-white px-4 py-2 text-sm font-medium hover:opacity-90 transition-opacity">
                     Get Started
-                </button>
+                </a>
             </div>
         </div>
     </nav>
@@ -122,17 +46,17 @@
                         Empowering Small Businesses with AI
                     </h1>
                     <p class="text-lg text-secondary mb-8 max-w-xl">
-                        Bridge the gap between complexity and clarity. I provide tailored AI strategies and automation
+                        Bridge the gap between complexity and clarity. Get support for tailored AI strategies and automation
                         tools built for sustainable small business growth.
                     </p>
                     <div class="flex flex-wrap gap-4">
-                        <button class="bg-primary text-white px-6 py-3 text-sm font-semibold flex items-center gap-2">
+                        <a href="#services" class="bg-primary text-white px-6 py-3 text-sm font-semibold flex items-center gap-2">
                             Explore Solutions <span class="material-symbols-outlined">arrow_forward</span>
-                        </button>
-                        <button
+                        </a>
+                        <a href="https://ctosync.com/qa/25-unexpected-ways-ai-has-transformed-business-processes-real-improvement-stories/"
                             class="border border-primary text-primary px-6 py-3 text-sm font-semibold hover:bg-surface-container transition-colors">
                             View Case Studies
-                        </button>
+                        </a>
                     </div>
                 </div>
                 <div class="relative">
@@ -141,8 +65,8 @@
                             data-alt="Modern minimalist office workspace with high-end tech equipment, soft natural morning light, and clean organized desk aesthetic"
                             src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVnbzZDODOzVFCQUjp4SFxQZW24GTVoEqVpAjIbPlV2Hy8mwQnfxwIQ4BkcFzdWc5nytS_evjKm9AgJuTc-6UZHLNMJZUYw4nET--kbypokeYAkpzIz91iIHzm_qC6JuLlVS_9-bSKL0U4svbmxuVwnpvhxDIqAG6mr4OoyPug5x4mQQTH6uiePZJbeLIYxzzmcCTqN9qW1s16Cds9kurCZYjQdhyq3Jrnpdr7kTABlznfePKUs9GYplBu_g7ObTuI9DwKEZIWq84" />
                         <div class="absolute -bottom-6 -left-6 bg-primary p-6 text-white hidden lg:block">
-                            <div class="text-3xl font-bold">100+</div>
-                            <div class="text-xs uppercase tracking-widest">Processes Automated</div>
+                            <div class="text-3xl font-bold">10+</div>
+                            <div class="text-xs uppercase tracking-widest">Successful projects</div>
                         </div>
                     </div>
                 </div>
@@ -152,25 +76,20 @@
         <section class="py-24 bg-surface-container-lowest">
             <div class="max-w-[1600px] mx-auto px-6">
                 <div class="mb-16">
-                    <h2 class="text-xs font-semibold text-primary uppercase tracking-[0.2em] mb-4">Our Services</h2>
+                    <h2 id="services" class="text-xs font-semibold text-primary uppercase tracking-[0.2em] mb-4 scroll-mt-[10vh]">Our Services</h2>
                     <h3 class="text-3xl md:text-4xl font-semibold text-on-surface">Automation, Strategy, and Growth</h3>
                 </div>
                 <div class="grid grid-cols-1 md:grid-cols-12 gap-1">
                     <!-- Strategy Card -->
                     <div
-                        class="md:col-span-8 bg-surface-container p-8 min-h-[400px] flex flex-col justify-between hover:bg-surface-container-high transition-colors">
+                        class="md:col-span-8 bg-surface-container p-8 min-h-[200px] flex flex-col justify-between hover:bg-surface-container-high transition-colors">
                         <div class="max-w-md">
                             <span class="material-symbols-outlined text-primary text-4xl mb-6">insights</span>
                             <h4 class="text-2xl font-semibold mb-4 text-on-surface">Custom AI Strategy</h4>
                             <p class="text-secondary leading-relaxed">
-                                Not all AI is created equal. I build roadmaps that align with your specific business
+                                Not all AI is created equal. Together we can build roadmaps that align with your specific business
                                 goals, identifying high-impact areas for implementation.
                             </p>
-                        </div>
-                        <div class="flex justify-end">
-                            <img alt="Data visualization" class="w-48 h-32 object-cover grayscale opacity-50"
-                                data-alt="Clean architectural shot of high-end data center or digital visualization screens with blue and gray tones"
-                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1zqsYCAuu_kzStxpW1hLO5D9YA822yJM56EnCsBXkCnv3lc_FCg5tKdcejIoTLxhVW6QTi5d5tD7ovSFkWUd68FAIwYmcFTCQIqlintHHBBBYK0gySuxcSr4sQTI2UeNsLh9e7Y6_iS-9NCEBNIcCkZvpKk-IcV4CLU6SxPKAEg08ehBCbkx_euhG6Gf_ymRcNtnpTMeDv2nzlyw4Yog_QE2X1cw_lt7Fh4dzFCUIuJWZrZc-Tf6-TPL2rLtnC5S-t38d8eGl5SQ" />
                         </div>
                     </div>
                     <!-- Growth Card -->
@@ -179,14 +98,14 @@
                             <span class="material-symbols-outlined text-4xl mb-6">trending_up</span>
                             <h4 class="text-2xl font-semibold mb-4">Scalable Growth</h4>
                             <p class="text-white/80 leading-relaxed">
-                                Leveraging data-driven insights to unlock new revenue streams and customer acquisition
-                                channels.
+                                Multiply your output and drive sustainable revenue. Harness the power of AI to scale your 
+                                business faster and smarter.
                             </p>
                         </div>
-                        <button class="text-sm font-semibold flex items-center gap-2 group">
+                        <a href="mailto:bodalepaul.workmail@gmail.com" class="text-sm font-semibold flex items-center gap-2 group">
                             Learn More <span
                                 class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
-                        </button>
+                        </a>
                     </div>
                     <!-- Automation Card -->
                     <div class="md:col-span-4 bg-surface-container-high p-8 flex flex-col justify-between">
@@ -194,7 +113,7 @@
                             <span class="material-symbols-outlined text-primary text-4xl mb-6">settings_suggest</span>
                             <h4 class="text-xl font-semibold mb-4 text-on-surface">Workflow Automation</h4>
                             <p class="text-secondary text-sm leading-relaxed">
-                                Reclaim 20+ hours a week by automating repetitive administrative and operational tasks.
+                                Reclaim valuable time by automating repetitive administrative and operational tasks.
                             </p>
                         </div>
                     </div>
@@ -216,25 +135,25 @@
             </div>
         </section>
         <!-- Testimonials -->
-        <section class="py-24 bg-white border-y border-outline-variant">
+        <section id="testimonials" class="py-24 bg-white border-y border-outline-variant">
             <div class="max-w-[1600px] mx-auto px-6">
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
                     <div>
                         <span class="material-symbols-outlined text-6xl text-primary/20 mb-6">format_quote</span>
                         <blockquote class="text-3xl font-light text-on-surface leading-tight mb-8 italic">
-                            "Transformed our operations. We went from manually managing lead flows to a fully automated
-                            system that qualifies prospects while we sleep. The clarity brought to our strategy was
-                            game-changing."
+                            "The impact has been significant: our conversion rates improved measurably compared to traditional methods, 
+                            and customers report feeling more confident in their decisions. What surprised us most was how AI didn't just automate the process, 
+                            it simplified it in a way that boosted both customer satisfaction and retention."
                         </blockquote>
                         <div class="flex items-center gap-4">
                             <div class="w-12 h-12 bg-surface-container-high overflow-hidden">
                                 <img alt="Client portrait" class="w-full h-full object-cover"
                                     data-alt="Professional headshot of a business owner in a modern sunlit office, blurred background, approachable look"
-                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEjtzfvO-BgdEaoFH9Zss_IaPHMce74B4xpTws9_XmiD1lmBE9Z5X4jULCyeNbkWLVCdE-kLu6PLw-vOjv1i_3Bz9bp1NGcRBEjGqje34e1Fr_Rt1z6moiYpQkwUo4qtzKS4wXUoVwut34HEMn6mY0O6-ESJHTCjYGdTLaVQlm2qM8RoSYsnMwu3k5YlDSfvqwCUvq2M5ZAOqxrklBnKHketH7huikQL9BRTHJoQjPYs6LfxCpZE8Ty7bov8ZeutGFiX7XPOMeozI" />
+                                    src="assets/Louis-Ducruet-profile-pic.png" />
                             </div>
                             <div>
-                                <div class="font-semibold text-on-surface">David Chen</div>
-                                <div class="text-sm text-secondary">Founder, Nexus Logistics</div>
+                                <div class="font-semibold text-on-surface">Louis Ducruet</div>
+                                <div class="text-sm text-secondary">Founder & CEO, Eprezto</div>
                             </div>
                         </div>
                     </div>
@@ -242,19 +161,16 @@
                         <h4 class="text-xl font-semibold mb-6">Impact by the numbers</h4>
                         <div class="space-y-8">
                             <div>
-                                <div class="text-4xl font-bold text-primary mb-1">45%</div>
-                                <div class="text-sm text-secondary uppercase tracking-widest">Reduction in operational
-                                    costs</div>
+                                <div class="text-4xl font-bold text-primary mb-1">40%</div>
+                                <div class="text-sm text-secondary uppercase tracking-widest">Reduction in processing time</div>
                             </div>
                             <div class="border-t border-outline-variant pt-8">
-                                <div class="text-4xl font-bold text-primary mb-1">3x</div>
-                                <div class="text-sm text-secondary uppercase tracking-widest">Increase in lead
-                                    conversion</div>
+                                <div class="text-4xl font-bold text-primary mb-1">34%</div>
+                                <div class="text-sm text-secondary uppercase tracking-widest">Increase in overall productivity</div>
                             </div>
                             <div class="border-t border-outline-variant pt-8">
-                                <div class="text-4xl font-bold text-primary mb-1">20+</div>
-                                <div class="text-sm text-secondary uppercase tracking-widest">Hours saved weekly per
-                                    team member</div>
+                                <div class="text-4xl font-bold text-primary mb-1">55%</div>
+                                <div class="text-sm text-secondary uppercase tracking-widest">Faster task completion</div>
                             </div>
                         </div>
                     </div>
@@ -270,40 +186,44 @@
                     bottlenecks.
                 </p>
                 <div class="flex justify-center gap-4">
-                    <button class="bg-primary text-white px-8 py-4 font-semibold hover:bg-blue-700 transition-colors">
+                    <a href="mailto:bodalepaul.workmail@gmail.com" class="bg-primary text-white px-8 py-4 font-semibold hover:bg-blue-700 transition-colors">
                         Schedule a Call
-                    </button>
+                    </a>
                 </div>
             </div>
         </section>
     </main>
     <!-- Footer -->
-    <footer class="bg-[#f4f4f4] dark:bg-[#161616] border-t border-[#e0e0e0] dark:border-[#393939] py-12">
+    <footer id="footer" class="bg-[#f4f4f4] dark:bg-[#161616] border-t border-[#e0e0e0] dark:border-[#393939] py-12">
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8 px-6 max-w-[1600px] mx-auto">
             <div>
-                <div class="text-lg font-bold text-[#161616] dark:text-white mb-4">AI Strategy Hub</div>
+                <div class="text-lg font-bold text-[#161616] dark:text-white mb-4">AI Spark</div>
                 <p class="font-['IBM_Plex_Sans'] text-xs text-[#525252] dark:text-[#c6c6c6] max-w-sm mb-6">
-                    © 2024 AI Strategy Hub. Built for Productive Clarity. Delivering enterprise-grade intelligence to
-                    the heart of small business.
+                    <span class="block">© 2026 AI Spark - All rights reserved.</span>
+                    Built for Productive Clarity. Delivering enterprise-grade intelligence to the heart of small business.
                 </p>
-                <div class="flex gap-6">
-                    <a class="font-['IBM_Plex_Sans'] text-xs text-[#525252] dark:text-[#c6c6c6] hover:text-[#0f62fe] dark:hover:text-[#78a9ff] underline"
-                        href="#">Privacy Policy</a>
-                    <a class="font-['IBM_Plex_Sans'] text-xs text-[#525252] dark:text-[#c6c6c6] hover:text-[#0f62fe] dark:hover:text-[#78a9ff] underline"
-                        href="#">Terms of Service</a>
-                </div>
             </div>
             <div class="flex flex-col md:items-end justify-between">
                 <div class="flex gap-8 mb-8">
-                    <a class="font-['IBM_Plex_Sans'] text-xs text-[#525252] dark:text-[#c6c6c6] hover:text-[#0f62fe] dark:hover:text-[#78a9ff] underline"
-                        href="#">LinkedIn</a>
-                    <a class="font-['IBM_Plex_Sans'] text-xs text-[#525252] dark:text-[#c6c6c6] hover:text-[#0f62fe] dark:hover:text-[#78a9ff] underline"
-                        href="#">Github</a>
+                    <a class="flex items-center gap-2 font-['IBM_Plex_Sans'] text-sm text-[#525252] dark:text-[#c6c6c6] hover:text-[#0f62fe] dark:hover:text-[#78a9ff] transition-colors"
+                        href="https://www.linkedin.com/in/paul-bodale">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                        </svg>
+                        <span class="hover:underline">LinkedIn</span>
+                    </a>
+                    <a class="flex items-center gap-2 font-['IBM_Plex_Sans'] text-sm text-[#525252] dark:text-[#c6c6c6] hover:text-[#0f62fe] dark:hover:text-[#78a9ff] transition-colors"
+                        href="https://github.com/BPaul01">
+                        <svg class="w-[22px] h-[22px]" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                        </svg>
+                        <span class="hover:underline">Github</span>
+                    </a>
                 </div>
                 <div class="text-right">
                     <div class="text-xs text-[#525252] font-semibold mb-1 uppercase tracking-wider">Contact</div>
                     <a class="text-primary font-medium hover:underline"
-                        href="mailto:hello@aistrategyhub.com">hello@aistrategyhub.com</a>
+                        href="mailto:bodalepaul.workmail@gmail.com">bodalepaul.workmail@gmail.com</a>
                 </div>
             </div>
         </div>
